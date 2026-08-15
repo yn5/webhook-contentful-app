@@ -1,3 +1,5 @@
+
+
 ![Contentful App](https://img.shields.io/badge/Contentful-App-blue)
 [![Tests Action Status](https://github.com/yn5/webhook-contentful-app/workflows/Tests/badge.svg)](https://github.com/yn5/webhook-contentful-app/actions)
 
@@ -36,7 +38,7 @@ Install the app into your preferred space. Create and save a new webhook in it's
 
 ![Content type sidebar configuration dialog](./docs/sidebar-config.png)
 
-Enter the content modelling section in your space and modify the sidebar configation of a content type to show the app in the sidebar.
+Enter the content modelling section in your space and modify the sidebar configuration of a content type to show the app in the sidebar.
 
 ## Development
 
