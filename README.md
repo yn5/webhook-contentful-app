@@ -3,6 +3,8 @@
 
 # Webhook Contentful app
 
+> **⚠️ Discontinued.** The hosted version of this app (`https://webhook-contentful-app.vercel.app`) was taken down on 12 December 2026, and this repository is no longer maintained. If your Contentful app still points to that URL, its sidebar will be empty: fork this repository, deploy your own copy (see [Development](#development)) and update the App URL in your app definition. Still relying on it, or need help moving? [Open an issue](https://github.com/yn5/webhook-contentful-app/issues/new) and let me know.
+
 > A Contentful App to trigger a custom webhook from the sidebar.
 
 ![Screenshot of the Configuration Screen and the Webhook app in the sidebar](./screenshot.png)
@@ -11,17 +13,13 @@ This project was bootstrapped with [Create Contentful App](https://github.com/co
 
 ## Setup
 
-[The Contentful App Framework](https://www.contentful.com/developers/docs/extensibility/app-framework/) allows developers to extend the Contentful UI with custom functionality. You can install the app and use its hosted version without editing any code.
+[The Contentful App Framework](https://www.contentful.com/developers/docs/extensibility/app-framework/) allows developers to extend the Contentful UI with custom functionality. There is no hosted version anymore: deploy your own copy first (see [Development](#development)).
 
 To install this app head over to your organization settings and create a new app.
 
 ![Installation dialog](./docs/installation.png)
 
-Define the application name you prefer and the following App URL: `https://webhook-contentful-app.vercel.app`.
-
-**While anyone is free to make use of the public app be aware that USAGE IS AT OWN RISK.** The public version is tightly coupled to my use case and can change. There is no guarantee for backwards-compatibility.
-
-**It's recommended to fork the repository and deploy your own version.**
+Define the application name you prefer and set the App URL to the address of your own deployment.
 
 This app supports the following locations in the Contentful UI:
 
